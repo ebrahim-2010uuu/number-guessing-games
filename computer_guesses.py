@@ -22,7 +22,12 @@ while True:
     elif guess1.lower()=="lower":
         high=guess-1
     i+=1
- again=input("Do you want to play again(yes/no):")
+ while True:
+  again=input("Do you want to play again(yes/no):")
+  if again in ["yes","no"]:
+    break
+  else:
+    print("Enter yes/no!")
  if again!="yes":
    break
 
